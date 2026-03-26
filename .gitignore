@@ -1,0 +1,9 @@
+samples/**/node_modules/
+samples/**/.venv/
+samples/**/__pycache__/
+samples/**/*.db
+samples/**/data/tasks.json
+samples/**/app/build/
+samples/**/.idea/
+*.pyc
+.DS_Store
